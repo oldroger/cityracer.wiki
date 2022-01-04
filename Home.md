@@ -1,7 +1,24 @@
-Welcome to the cityracer wiki!
-Setup of environment:
-Follow this guide:
-https://flutter.dev/docs/get-started/editor
-Download https://developer.android.com/studio
-In case of case-sensitive File System, open Android Studio->Help->Edit Preferences and type in the config file:
-idea.case.sensitive.fs=true
+Requirements:
+* Tracking of 
+ * tour data
+ * speed: current, average, max
+ * distance
+ * duration: overall, just driving
+* Show 
+  * the current position on a map
+  * the tracked data in real-time
+* number and content of the displayed and tracked data can be configured
+* Connections:
+  * Download older tours from Komoot
+  * Upload last tour to Strava
+* USP:
+  * current speed in real-time
+  * select and older route and drive against it: deviation of tour, current distance vs. distance of tour to compare
+  * view in portrait and landscape
+  * rain or drops on the display (smart phone) won't lead to stopped tour or other interruptions
+  * 100% stable (fingers crossed)
+
+
+
+
+
