@@ -1,12 +1,12 @@
 Requirements:
 * Tracking of 
   * tour data
-  * speed: current, average, max
+  * speed: current (real-time), average, max
   * distance
   * duration: overall, just driving
 * Show 
   * the current position on a map
-  * the tracked data in real-time
+  * the tracked data 
 * number and content of the displayed and tracked data can be configured
 * Connections:
   * Download older tours from Komoot
