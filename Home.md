@@ -7,29 +7,26 @@ Requirements:
     * choose from Stored files
     * choose from Komoot
     * choose from Strava
-* Export activity to strava
-* Configure the display
+    * Export activity to strava
+    * Configure the display
 
-* Tracking of 
+* The app enables tracking of 
   * tour data
   * speed: current (real-time), average, max
   * distance
   * duration: overall, just driving
   * data retrieval by means of GPS (1. version)
-* Show 
+* The app will display 
   * the current position on a map
   * the tracked data 
-* number and content of the displayed and tracked data can be configured
-* in case of application is forced to background, tracking should run nevertheless
-* current tour should be cached
-* Connections:
-  * Download older tours from Komoot
-  * Upload last tour to Strava
+* In case of application is forced to background, tracking should run nevertheless
+* Current tour should be cached
 
 * USP:
   * current speed in real-time
   * view in portrait and landscape
   * rain or drops on the display (smart phone) won't lead to stopped tour or other interruptions
+  * easy retrieval in case of app got to background, smartphone battery empty, ...
  
 
 
