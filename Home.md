@@ -8,7 +8,7 @@ Requirements:
     * choose from Komoot
     * choose from Strava
     * Export activity to strava
-    * Configure the display
+  * Configure the display
 
 * The app enables tracking of 
   * tour data
