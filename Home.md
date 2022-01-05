@@ -1,9 +1,9 @@
 Requirements:
 * Tracking of 
- * tour data
- * speed: current, average, max
- * distance
- * duration: overall, just driving
+  * tour data
+  * speed: current, average, max
+  * distance
+  * duration: overall, just driving
 * Show 
   * the current position on a map
   * the tracked data in real-time
