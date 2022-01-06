@@ -26,7 +26,7 @@
 
 USP:
 
-current speed in real-time
-view in portrait and landscape
-rain or drops on the display (smart phone) won't lead to stopped tour or other interruptions
-easy retrieval in case of app got to background, smartphone battery empty, ...
+* current speed in real-time
+* view in portrait and landscape
+* rain or drops on the display (smart phone) won't lead to stopped tour or other interruptions
+* easy retrieval in case of app got to background, smartphone battery empty, ...
