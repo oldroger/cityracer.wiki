@@ -12,4 +12,5 @@
 * https://pub.dev/packages/provider 6.0.2 for location.listen()
 
 # Helpful pages
-https://stackoverflow.com/questions/60920079/location-onchange-function-keeps-getting-called-even-when-location-is-static-fl
+* https://stackoverflow.com/questions/60920079/location-onchange-function-keeps-getting-called-even-when-location-is-static-fl
+* https://developer.android.com/training/location/background
