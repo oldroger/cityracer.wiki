@@ -7,5 +7,5 @@
 * `flutter create .`
 * `flutter run`
 
-Packages
-https://pub.dev/packages/location 4.3.0
+# Packages
+https://pub.dev/packages/location 4.3.0 - no iOS support
