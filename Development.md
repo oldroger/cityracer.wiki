@@ -10,3 +10,6 @@
 # Packages
 * https://pub.dev/packages/location 4.3.0 - no iOS support
 * https://pub.dev/packages/provider 6.0.2 for location.listen()
+
+# Helpful pages
+https://stackoverflow.com/questions/60920079/location-onchange-function-keeps-getting-called-even-when-location-is-static-fl
