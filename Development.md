@@ -6,3 +6,6 @@
 * `rm -rf ios/*`
 * `flutter create .`
 * `flutter run`
+
+Packages
+https://pub.dev/packages/location 4.3.0
